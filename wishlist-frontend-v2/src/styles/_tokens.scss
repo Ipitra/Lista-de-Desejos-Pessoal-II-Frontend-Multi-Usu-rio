@@ -1,0 +1,27 @@
+// Design tokens for the Personal Wishlist app.
+// A wishlist is a private, handwritten kind of document, so the palette
+// leans toward paper, ink and a single "wished-for" gold, with a quiet
+// green for confirmed / purchased state rather than a generic status blue.
+
+$color-paper: #faf7f2;
+$color-paper-raised: #ffffff;
+$color-ink: #221f1c;
+$color-ink-muted: #6f6a62;
+$color-line: #e3ddd0;
+
+$color-wish: #c9a227; // unpurchased / still wished for
+$color-wish-soft: #f7ecc4;
+
+$color-fulfilled: #2f6f62; // purchased / done
+$color-fulfilled-soft: #dbeae5;
+
+$color-danger: #b5533c;
+$color-danger-soft: #f3ddd5;
+
+$font-display: 'Fraunces', 'Iowan Old Style', 'Georgia', serif;
+$font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+$radius-sm: 4px;
+$radius-md: 8px;
+
+$max-width: 640px;
